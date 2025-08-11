@@ -1,0 +1,14 @@
+# Настройки базы данных PostgreSQL
+FSTR_DB_HOST=localhost
+FSTR_DB_PORT=5432
+FSTR_DB_LOGIN=postgres
+FSTR_DB_PASS=your_password_here
+FSTR_DB_NAME=pereval_db
+
+# Настройки Django
+DEBUG=True
+SECRET_KEY=your-secret-key-here
+
+# Настройки безопасности
+ALLOWED_HOSTS=localhost,127.0.0.1
+
